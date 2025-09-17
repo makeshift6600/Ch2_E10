@@ -2,7 +2,7 @@
 File NameL Ch2_E10
 Date: 9/2025
 Programmer: Jamen Cannady
-Requirments:
+Requirments: calculating mpg of a car
 */
 
 #include <iostream>
@@ -10,5 +10,7 @@ using namespace std;
 
 int main()
 {
-    std::cout << "Hello World!\n";
+    int Gas = 15, Miles = 375;
+    double Mpg = Miles / Gas;
+    cout << Mpg;
 }
